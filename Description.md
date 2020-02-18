@@ -1,0 +1,4 @@
+* The aim of the project is to create a photo-sharing web application using Ruby on rails and SQLite.
+* In this project, we use MVC architecture to create 3 models for users, photos and comments. Using these 3 models we store data and information about various photos posted on the website. This information includes Information of the user of the photo, general information of the photo and the information about its comments.
+* This project includes creating models and migrating data from a load_data file into it and then storing it in a SQLite database. After this, the data is displayed with the help of views and controllers.
+* Youtube Video Link: https://youtu.be/J-H-vPHDKGc
